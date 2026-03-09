@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MY NOTEBOOK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero main-hero">
+        <div class="hero-content">
+          <h1 class="brand-title">
+            <span>MY NOTEBOOK</span>
+          </h1>
+          <p id="heroSubtitle" class="hero-subtitle">
+            Plataforma digital de escritura académica para el trabajo en el salón de clases. El estudiante redacta su
+            producción escrita, descarga el documento en PDF y lo entrega según las instrucciones del docente.
+          </p>
+          <div class="hero-ribbon" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="author-card">
+            <div class="author-glow" aria-hidden="true"></div>
+            <div class="author-photo-wrap">
+              <img src="profile.png" alt="Christian Mercado" class="author-photo" />
+            </div>
+            <div class="author-copy">
+              <p id="authorEyebrow" class="author-eyebrow">Creado por</p>
+              <h2 id="authorName" class="author-name">Christian J. Mercado</h2>
+              <p id="authorDescription" class="author-description">
+                Libreta académica con identidad propia para redactar ensayos y párrafos con un formato limpio,
+                profesional y listo para descargar.
+              </p>
+            </div>
+            <a
+              id="authorLink"
+              class="author-link"
+              href="https://www.linkedin.com/in/christian-j-mercado-cuevas-m-s-ed-bbb0931b6/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Ver perfil en LinkedIn
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <section class="card instructions-card">
+        <div class="card-header-row">
+          <h2 id="instructionsTitle">Plataforma de escritura académica</h2>
+        </div>
+        <ul class="instructions-list">
+          <li id="instructionItem1">Esta plataforma está diseñada para la redacción de ensayos y párrafos dentro del salón de clases.</li>
+          <li id="instructionItem2">Permite completar la información académica del estudiante, desarrollar el escrito y descargar el trabajo final en formato PDF.</li>
+          <li id="instructionItem3">Una vez finalizado, el estudiante debe subir el PDF a la plataforma correspondiente o enviarlo al correo electrónico indicado por el docente.</li>
+          <li id="instructionItem4">Toda la producción escrita debe realizarse directamente en esta libreta digital.</li>
+        </ul>
+      </section>
+
+      <div class="content-grid">
+        <aside class="card outline-panel">
+          <div class="card-header-row">
+            <h2 id="outlineTitle">Estructura de la libreta</h2>
+          </div>
+          <ol id="outlineList"></ol>
+        </aside>
+
+        <main class="main-column">
+          <section class="card" id="studentInfo">
+            <h2 id="studentInfoTitle">Información del estudiante</h2>
+            <div class="student-grid">
+              <div>
+                <label id="titleLabel" for="title">Título del escrito *</label>
+                <input id="title" type="text" />
+              </div>
+              <div>
+                <label id="courseLabel" for="course">Curso</label>
+                <input id="course" type="text" />
+              </div>
+              <div>
+                <label id="teacherLabel" for="teacher">Maestro</label>
+                <input id="teacher" type="text" />
+              </div>
+              <div>
+                <label id="dateLabel" for="date">Fecha *</label>
+                <input id="date" type="date" />
+              </div>
+              <div>
+                <label id="studentNameLabel" for="studentName">Nombre del estudiante *</label>
+                <input id="studentName" type="text" />
+              </div>
+              <div>
+                <label id="languageLabel" for="languageSelect">Idioma de la aplicación</label>
+                <select id="languageSelect">
+                  <option value="es">Español</option>
+                  <option value="en">English</option>
+                </select>
+              </div>
+              <div>
+                <label id="writingModeLabel" for="writingModeSelect">Formato de escritura</label>
+                <select id="writingModeSelect">
+                  <option value="essay">Ensayo</option>
+                  <option value="paragraph">Párrafo</option>
+                </select>
+              </div>
+              <div>
+                <label id="gradeSectionLabel" for="gradeSection">Grado / Sección</label>
+                <input id="gradeSection" type="text" />
+              </div>
+              <div class="student-grid-wide">
+                <label id="topicLabel" for="topic">Tema</label>
+                <input id="topic" type="text" placeholder="¿Sobre qué va a escribir el estudiante?" />
+              </div>
+              <div class="student-grid-full">
+                <p id="modeDescription" class="helper-text mode-inline-help is-hidden"></p>
+              </div>
+            </div>
+          </section>
+
+          <section class="card mode-card" data-mode="essay" data-section-key="essayIntroduction" id="sec-essayIntroduction">
+            <div class="mode-card-header">
+              <h2 id="essayIntroductionHeading">I. Introducción</h2>
+              <button type="button" class="section-toggle-btn remove-section-btn" data-action="remove-section" data-mode="essay" data-section-key="essayIntroduction">
+                Quitar parte
+              </button>
+            </div>
+            <textarea id="section-essayIntroduction"></textarea>
+          </section>
+
+          <section class="card mode-card" data-mode="essay" data-section-key="essayBody1" id="sec-essayBody1">
+            <div class="mode-card-header">
+              <h2 id="essayBody1Heading">II. Párrafo de desarrollo 1</h2>
+              <button type="button" class="section-toggle-btn remove-section-btn" data-action="remove-section" data-mode="essay" data-section-key="essayBody1">
+                Quitar parte
+              </button>
+            </div>
+            <textarea id="section-essayBody1"></textarea>
+          </section>
+
+          <section class="card mode-card" data-mode="essay" data-section-key="essayBody2" id="sec-essayBody2">
+            <div class="mode-card-header">
+              <h2 id="essayBody2Heading">III. Párrafo de desarrollo 2</h2>
+              <button type="button" class="section-toggle-btn remove-section-btn" data-action="remove-section" data-mode="essay" data-section-key="essayBody2">
+                Quitar parte
+              </button>
+            </div>
+            <textarea id="section-essayBody2"></textarea>
+          </section>
+
+          <section class="card mode-card" data-mode="essay" data-section-key="essayBody3" id="sec-essayBody3">
+            <div class="mode-card-header">
+              <h2 id="essayBody3Heading">IV. Párrafo de desarrollo 3</h2>
+              <button type="button" class="section-toggle-btn remove-section-btn" data-action="remove-section" data-mode="essay" data-section-key="essayBody3">
+                Quitar parte
+              </button>
+            </div>
+            <textarea id="section-essayBody3"></textarea>
+          </section>
+
+          <section class="card mode-card" data-mode="essay" data-section-key="essayConclusion" id="sec-essayConclusion">
+            <div class="mode-card-header">
+              <h2 id="essayConclusionHeading">V. Conclusión</h2>
+              <button type="button" class="section-toggle-btn remove-section-btn" data-action="remove-section" data-mode="essay" data-section-key="essayConclusion">
+                Quitar parte
+              </button>
+            </div>
+            <textarea id="section-essayConclusion"></textarea>
+          </section>
+
+          <section class="card mode-card" data-mode="paragraph" data-section-key="paragraphTopicSentence" id="sec-paragraphTopicSentence">
+            <div class="mode-card-header">
+              <h2 id="paragraphTopicSentenceHeading">I. Topic Sentence</h2>
+              <button type="button" class="section-toggle-btn remove-section-btn" data-action="remove-section" data-mode="paragraph" data-section-key="paragraphTopicSentence">
+                Quitar parte
+              </button>
+            </div>
+            <textarea id="section-paragraphTopicSentence"></textarea>
+          </section>
+
+          <section class="card mode-card" data-mode="paragraph" data-section-key="paragraphSupportingSentences" id="sec-paragraphSupportingSentences">
+            <div class="mode-card-header">
+              <h2 id="paragraphSupportingSentencesHeading">II. Supporting Sentences</h2>
+              <button type="button" class="section-toggle-btn remove-section-btn" data-action="remove-section" data-mode="paragraph" data-section-key="paragraphSupportingSentences">
+                Quitar parte
+              </button>
+            </div>
+            <textarea id="section-paragraphSupportingSentences"></textarea>
+          </section>
+
+          <section class="card mode-card" data-mode="paragraph" data-section-key="paragraphConcludingSentence" id="sec-paragraphConcludingSentence">
+            <div class="mode-card-header">
+              <h2 id="paragraphConcludingSentenceHeading">III. Concluding Sentence</h2>
+              <button type="button" class="section-toggle-btn remove-section-btn" data-action="remove-section" data-mode="paragraph" data-section-key="paragraphConcludingSentence">
+                Quitar parte
+              </button>
+            </div>
+            <textarea id="section-paragraphConcludingSentence"></textarea>
+          </section>
+
+          <section class="card action-card">
+            <div id="sectionAddButtons" class="section-add-buttons compact"></div>
+            <div class="button-row">
+              <button id="resetBtn" class="btn btn-secondary">Borrar todo</button>
+              <button id="loadExampleBtn" class="btn btn-secondary">Cargar ejemplo</button>
+              <button id="saveDraftBtn" class="btn">Guardar borrador</button>
+              <button id="loadSavedDraftBtn" class="btn btn-secondary">Cargar borrador guardado</button>
+              <button id="submitBtn" class="btn btn-strong">Descargar documento final</button>
+            </div>
+            <p id="saveState" class="meta"></p>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
